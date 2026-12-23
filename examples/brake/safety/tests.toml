@@ -1,0 +1,13 @@
+[[test]]
+id = "T-forged"
+title = "Forged, old and repeated requests"
+parents = ["SR-01"]
+files = ["tests/test_request.c"]
+result = "request"
+
+[[test]]
+id = "T-time"
+title = "Time from the end of the request to the closed brake"
+parents = ["SR-02"]
+files = ["tests/test_output.c"]
+result = "output"

@@ -1,0 +1,18 @@
+[project]
+name = "Holding brake"
+items = ["safety/*.toml"]
+lock = "safety/evidence.lock"
+
+[kinds.hazard]
+children = ["requirement"]
+
+[kinds.requirement]
+parents = ["hazard"]
+children = ["design", "test"]
+
+[kinds.design]
+parents = ["requirement"]
+
+[kinds.test]
+parents = ["requirement"]
+result = true

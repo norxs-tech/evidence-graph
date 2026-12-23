@@ -1,0 +1,12 @@
+[[design]]
+id = "D-request"
+title = "Check of the request"
+parents = ["SR-01"]
+files = ["src/request.c"]
+packages = ["mbedtls"]
+
+[[design]]
+id = "D-output"
+title = "Output with monitoring of the time"
+parents = ["SR-01", "SR-02"]
+files = ["src/output.c"]

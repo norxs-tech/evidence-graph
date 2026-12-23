@@ -1,0 +1,1 @@
+/* Output of the brake. Only its presence matters for the example. */

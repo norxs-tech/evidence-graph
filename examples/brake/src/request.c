@@ -1,0 +1,1 @@
+/* Check of the request. Only its presence matters for the example. */

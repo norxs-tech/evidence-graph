@@ -1,0 +1,13 @@
+[[hazard]]
+id = "H-01"
+title = "The load drops because the brake opens by itself"
+
+[[requirement]]
+id = "SR-01"
+title = "The brake stays closed without a valid request"
+parents = ["H-01"]
+
+[[requirement]]
+id = "SR-02"
+title = "The brake closes within 100 ms after the request is gone"
+parents = ["H-01"]
