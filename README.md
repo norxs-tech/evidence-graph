@@ -15,6 +15,7 @@ A reference implementation by [norxs Technology LLC](https://www.norxs.com/).
 | **Reads** | TOML, JUnit XML from CTest, pytest, GoogleTest and others |
 | **Writes** | Markdown, CSV, Mermaid, SARIF 2.1.0, JSON |
 | **Evidence** | [Test report](docs/test-report.md) · [Traceability of this tool](docs/traceability.md) |
+| **Compliance** | [ISO/IEC 5230 and ISO/IEC 18974](docs/openchain.md) |
 | **Bill of materials** | [SPDX 2.3](sbom/evidence-graph-0.1.0.spdx.json) |
 | **License** | [Apache-2.0](LICENSE) |
 

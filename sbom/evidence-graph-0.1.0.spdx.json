@@ -3,9 +3,9 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "evidence-graph-0.1.0",
-  "documentNamespace": "https://www.norxs.com/spdx/evidence-graph-0.1.0-717d1b85-1fcb-52dd-aea3-69fa21333546",
+  "documentNamespace": "https://www.norxs.com/spdx/evidence-graph-0.1.0-fed90449-3794-5f22-a9e4-ed3023e7578a",
   "creationInfo": {
-    "created": "2026-12-23T22:48:46Z",
+    "created": "2026-12-24T00:09:21Z",
     "creators": [
       "Organization: norxs Technology LLC",
       "Tool: norxs-sbom-generator-2.0"
@@ -22,7 +22,7 @@
       "homepage": "https://www.norxs.com/",
       "filesAnalyzed": true,
       "packageVerificationCode": {
-        "packageVerificationCodeValue": "3bfab353f50e17a7b10082b983bc8164de76adbd"
+        "packageVerificationCodeValue": "577394e8d4b87dcf198b51c142008cd0482b00cd"
       },
       "licenseConcluded": "Apache-2.0",
       "licenseDeclared": "Apache-2.0",
@@ -276,11 +276,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "cb754722485aef1662a5fe7ee5847ec9d990ab97"
+          "checksumValue": "d13a3e9b3fc063f4394db24612cad91f2b2be50f"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "ca07a82b53d1e8bbeaca7d61335676b135bbeacfcfc1f8af923def641a08c89e"
+          "checksumValue": "2cb16fbf12148de9278fbea2bb18c1b0defffee7c5ca91ef48dadc02975b6acc"
         }
       ],
       "licenseConcluded": "Apache-2.0",
@@ -319,6 +319,25 @@
         {
           "algorithm": "SHA256",
           "checksumValue": "520b4f992d5463f39fa3633e302aa1b7d5eb3ba4c2614c42146205b35e492267"
+        }
+      ],
+      "licenseConcluded": "Apache-2.0",
+      "licenseInfoInFiles": [
+        "Apache-2.0"
+      ],
+      "copyrightText": "Copyright 2026 norxs Technology LLC"
+    },
+    {
+      "fileName": "./docs/openchain.md",
+      "SPDXID": "SPDXRef-File-84c880ea72af5350",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "90d02de93b6ecda947d6edc34dfed5605dbe61c6"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b2687688598ef16fdaf234be96659f73a449590c1a1a853c3d2c56f2ceaf1952"
         }
       ],
       "licenseConcluded": "Apache-2.0",
@@ -1149,6 +1168,11 @@
       "spdxElementId": "SPDXRef-Package-EvidenceGraph",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-File-8a4709670a4ae003"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-EvidenceGraph",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-84c880ea72af5350"
     },
     {
       "spdxElementId": "SPDXRef-Package-EvidenceGraph",
