@@ -1,0 +1,105 @@
+# SPDX-License-Identifier: Apache-2.0
+# (c) 2026 norxs Technology LLC
+
+[[goal]]
+id = "EVG-G01"
+title = "No outdated or missing evidence is taken for valid"
+
+[[goal]]
+id = "EVG-G02"
+title = "The effort after a change is known before the work starts"
+
+# --- Requirements ----------------------------------------------------------------------
+
+[[requirement]]
+id = "EVG-R01"
+title = "Malformed input is refused with a message that names the place"
+parents = ["EVG-G01"]
+
+[[requirement]]
+id = "EVG-R02"
+title = "A missing, wrong or circular link is found"
+parents = ["EVG-G01"]
+
+[[requirement]]
+id = "EVG-R03"
+title = "A change of anything that a result depends on makes the result invalid"
+parents = ["EVG-G01"]
+
+[[requirement]]
+id = "EVG-R04"
+title = "The impact analysis names exactly the evidence that a change invalidates"
+parents = ["EVG-G02"]
+
+[[requirement]]
+id = "EVG-R05"
+title = "Reports show every link and the state of the evidence"
+parents = ["EVG-G01"]
+
+# --- Design ----------------------------------------------------------------------------
+
+[[design]]
+id = "EVG-D-model"
+title = "Project file and items, strict reading"
+parents = ["EVG-R01", "EVG-R02", "EVG-R03", "EVG-R04"]
+files = ["src/evidence_graph/model.py", "src/evidence_graph/errors.py"]
+
+[[design]]
+id = "EVG-D-graph"
+title = "Links, dependencies of a result, fingerprints"
+parents = ["EVG-R02", "EVG-R03", "EVG-R04"]
+files = ["src/evidence_graph/graph.py", "src/evidence_graph/fingerprint.py"]
+
+[[design]]
+id = "EVG-D-check"
+title = "Rules, lock, acceptance of results"
+parents = ["EVG-R01", "EVG-R02", "EVG-R03"]
+files = [
+    "src/evidence_graph/accept.py", "src/evidence_graph/check.py", "src/evidence_graph/lock.py",
+    "src/evidence_graph/results.py",
+]
+
+[[design]]
+id = "EVG-D-impact"
+title = "Impact analysis"
+parents = ["EVG-R04"]
+files = ["src/evidence_graph/impact.py"]
+
+[[design]]
+id = "EVG-D-report"
+title = "Command line and reports"
+parents = ["EVG-R05"]
+files = [
+    "src/evidence_graph/__init__.py", "src/evidence_graph/__main__.py",
+    "src/evidence_graph/cli.py", "src/evidence_graph/report.py",
+]
+
+# --- Tests -----------------------------------------------------------------------------
+
+[[test]]
+id = "EVG-T-model"
+title = "Every kind of malformed project file and item"
+parents = ["EVG-R01"]
+files = ["tests/test_model.py", "tests/conftest.py"]
+result = "tests.test_model.*"
+
+[[test]]
+id = "EVG-T-check"
+title = "Each rule, each kind of change, damaged and interrupted lock"
+parents = ["EVG-R01", "EVG-R02", "EVG-R03"]
+files = ["tests/test_check.py", "tests/conftest.py"]
+result = "tests.test_check.*"
+
+[[test]]
+id = "EVG-T-impact"
+title = "Single changes and random projects, compared with the check"
+parents = ["EVG-R03", "EVG-R04"]
+files = ["tests/test_impact.py", "tests/conftest.py"]
+result = "tests.test_impact.*"
+
+[[test]]
+id = "EVG-T-report"
+title = "Content of all formats"
+parents = ["EVG-R05"]
+files = ["tests/test_report.py", "tests/conftest.py"]
+result = "tests.test_report.*"

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="brake" tests="2" failures="0">
+  <testcase name="request" status="run" time="0.02"/>
+  <testcase name="output" status="run" time="0.31"/>
+</testsuite>
