@@ -3,9 +3,9 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "evidence-graph-0.1.2",
-  "documentNamespace": "https://www.norxs.com/spdx/evidence-graph-0.1.2-12c9938b-9d26-5b67-97ef-3a4d3cde6823",
+  "documentNamespace": "https://www.norxs.com/spdx/evidence-graph-0.1.2-6bc95137-3977-581f-8205-d3fb05a4b2d8",
   "creationInfo": {
-    "created": "2026-12-28T14:57:13Z",
+    "created": "2026-12-29T01:26:56Z",
     "creators": [
       "Organization: norxs Technology LLC",
       "Tool: norxs-sbom-generator-2.0"
@@ -22,7 +22,7 @@
       "homepage": "https://www.norxs.com/",
       "filesAnalyzed": true,
       "packageVerificationCode": {
-        "packageVerificationCodeValue": "cabd6277c07aa2887e36134c8f8bcc4428d77c56"
+        "packageVerificationCodeValue": "597f236226bbd271654878e32ead1c37089549a0"
       },
       "licenseConcluded": "Apache-2.0",
       "licenseDeclared": "Apache-2.0",
@@ -219,11 +219,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "f6c176a90a773b0e18ee8389748cb50f00d8621f"
+          "checksumValue": "768d214e8d7059153cb82e6ca7b6cebb06a3d49b"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "2974869d94b41d01df2a9869043e82948ee3cefe54712c9099f05c10183a320b"
+          "checksumValue": "8f6eeb7a6a85d09d20e0b146ae2ad8d114162c19bb0c2cc586f7fc65090ba479"
         }
       ],
       "licenseConcluded": "Apache-2.0",
@@ -295,11 +295,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "3302cd49e09bd8cab54a84110f12a8f3b5ecda72"
+          "checksumValue": "dea2a06e2eb15ae91dae563528c705a39be7bde6"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "b3b511ee1d297f1c7e735dcd36d676450f59f90672b8788872d25dc1f26b494d"
+          "checksumValue": "65d62917b9031001d88ee82e29e9adc3d32b838f5cb561d569c1f41dd4db9e31"
         }
       ],
       "licenseConcluded": "Apache-2.0",
